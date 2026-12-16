@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 212" width="850" height="212">
+  <defs>
+    <pattern id="bp-minor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#131c2e" stroke-width="0.7" />
+    </pattern>
+    <pattern id="bp-major" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#bp-minor)" />
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#1a2740" stroke-width="1" />
+    </pattern>
+    <clipPath id="hdr-clip">
+      <rect x="1" y="1" width="848" height="210" rx="10" />
+    </clipPath>
+  </defs>
+
+  
+  <rect x="1" y="1" width="848" height="210" rx="10" fill="#0b101b" stroke="#243554" stroke-width="1.4" />
+  <rect x="1" y="1" width="848" height="210" fill="url(#bp-major)" clip-path="url(#hdr-clip)" />
+
+  
+  <g fill="none" stroke="#7aa2f7" stroke-width="1.6">
+    <path d="M 14 26 L 14 14 L 26 14" />
+    <path d="M 824 14 L 836 14 L 836 26" />
+    <path d="M 14 186 L 14 198 L 26 198" />
+    <path d="M 824 198 L 836 198 L 836 186" />
+  </g>
+
+  
+  <text x="32" y="34" fill="#7aa2f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.6">
+    DWG NO. THYRAVIKANT-01 // PROFILE SPEC
+  </text>
+  <text x="818" y="34" text-anchor="end" fill="#566d94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">
+    REV 2026.12 · STATUS: ACTIVE
+  </text>
+  <line x1="32" y1="46" x2="818" y2="46" stroke="#1d2c47" stroke-width="1" />
+
+  
+  <text x="32" y="100" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">
+    RAVIKANT SHARMA
+  </text>
+  <text x="32" y="128" fill="#9fb0cc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    B.Tech AI &amp; Data Engineering @ IIT Ropar
+  </text>
+
+  
+  <g transform="translate(736, 102)">
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#243554" stroke-width="1" />
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#364e7a" stroke-width="1" stroke-dasharray="4 3" />
+    <circle cx="0" cy="0" r="12" fill="none" stroke="#7aa2f7" stroke-width="1.2" />
+    <line x1="-52" y1="0" x2="52" y2="0" stroke="#243554" stroke-width="1" />
+    <line x1="0" y1="-48" x2="0" y2="48" stroke="#243554" stroke-width="1" />
+    <circle cx="0" cy="0" r="2.5" fill="#7aa2f7" />
+    <text x="32" y="-32" fill="#566d94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">FIG. 00</text>
+  </g>
+
+  
+  <line x1="32" y1="158" x2="818" y2="158" stroke="#1d2c47" stroke-width="1" />
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    <text x="32" y="184">
+      <tspan fill="#7aa2f7">LOC: </tspan>
+      <tspan fill="#c9d5e8">Ropar, IN</tspan>
+    </text>
+    <text x="818" y="184" text-anchor="end">
+      <tspan fill="#7aa2f7">COHORT: </tspan>
+      <tspan fill="#c9d5e8">2024 — 2028</tspan>
+    </text>
+  </g>
+</svg>
