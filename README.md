@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <!-- HEADER IMAGE -->
+  <!-- HEADER IMAGE 
   <img
     src="./assets/header-svg.svg"
     width="100%"
@@ -9,7 +9,15 @@
   />
 
   <br/><br/>
+  -->
+<!-- ANIMATED GIF HEADER -->
+  <img
+    src="./assets/ravikant-github-banner.gif"
+    width="100%"
+    alt="Ravikant Sharma - Animated Header"
+  />
 
+  <br/><br/>
   <!-- SOCIAL LINKS -->
   <sub>
     <a href="https://github.com/thyravikant?tab=repositories">
