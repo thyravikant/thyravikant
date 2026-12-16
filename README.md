@@ -44,7 +44,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/thyravikant/pacman-contribution-graph/output/pacman.svg"
+src="https://raw.githubusercontent.com/thyravikant/pacman-contribution-graph/output/pacman.svg?v=2"
     width="100%"
     alt="Red Pac-Man eating my GitHub contributions"
   />
